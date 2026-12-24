@@ -1,0 +1,250 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Compact cinema interface: light surfaces, teal actions and muted poster covers. */
+
+@theme inline {
+  --font-display: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 2px);
+  --radius-2xl: calc(var(--radius) + 4px);
+  --radius-3xl: calc(var(--radius) + 6px);
+  --radius-4xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  /* Brand tokens */
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-burgundy: var(--burgundy);
+  --color-burgundy-hover: var(--burgundy-hover);
+  --color-burgundy-foreground: var(--burgundy-foreground);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-ivory: var(--ivory);
+  --color-ivory-deep: var(--ivory-deep);
+  --color-success: var(--success);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
+  --shadow-soft: var(--shadow-soft);
+}
+
+:root {
+  --font-display: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 0.625rem;
+
+  /* Theme color tokens */
+  --ivory: #f6f8fa;
+  --ivory-deep: #edf2f5;
+  --navy: #233449;
+  --navy-deep: #172638;
+  --navy-foreground: #ffffff;
+  --burgundy: #0f766e;
+  --burgundy-hover: #115e59;
+  --burgundy-foreground: #ffffff;
+  --gold: #b88a45;
+  --gold-soft: #edf6f3;
+  --gold-foreground: #28554c;
+  --success: oklch(0.52 0.11 155);
+
+  --background: var(--ivory);
+  --foreground: oklch(0.283 0.016 259.8); /* #252A32 */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.283 0.016 259.8);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.283 0.016 259.8);
+  --primary: var(--navy);
+  --primary-foreground: var(--navy-foreground);
+  --secondary: var(--ivory-deep);
+  --secondary-foreground: var(--navy);
+  --muted: var(--ivory-deep);
+  /* #737B86 darkened slightly to pass WCAG AA on ivory */
+  --muted-foreground: #64748b;
+  --accent: #e7f2ef;
+  --accent-foreground: var(--navy);
+  --destructive: oklch(0.55 0.19 27);
+  --destructive-foreground: oklch(0.985 0.004 88);
+  --border: #e2e8f0;
+  --input: #cbd5e1;
+  --ring: var(--burgundy);
+
+  --shadow-soft: 0 1px 3px rgb(23 38 56 / 0.06);
+  --shadow-card: 0 3px 12px rgb(23 38 56 / 0.06);
+  --shadow-lift: 0 5px 16px rgb(23 38 56 / 0.10);
+
+  --chart-1: var(--burgundy);
+  --chart-2: var(--navy);
+  --chart-3: var(--gold);
+  --chart-4: oklch(0.6 0.08 200);
+  --chart-5: oklch(0.65 0.1 140);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.283 0.016 259.8);
+  --sidebar-primary: var(--navy);
+  --sidebar-primary-foreground: var(--navy-foreground);
+  --sidebar-accent: var(--ivory-deep);
+  --sidebar-accent-foreground: var(--navy);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--burgundy);
+}
+
+.page-intro {
+  background: linear-gradient(110deg, #fff 45%, #edf5f2 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.home-intro {
+  background: linear-gradient(110deg, #172638 0%, #243e50 65%, #2d5657 100%);
+  color: #f8fafc;
+}
+
+.cinema-banner {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 85% 30%, #285052 0%, transparent 52%), #172536;
+  border-bottom: 1px solid #2e4150;
+}
+
+.cinema-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 60%, rgb(8 17 28 / 0.22));
+}
+
+.poster-cover {
+  color: #f8fafc;
+  isolation: isolate;
+  background: linear-gradient(150deg, #385771, #1c2c40);
+}
+
+.poster-cover[data-tone="1"] {
+  background: linear-gradient(150deg, #466d68, #213c40);
+}
+
+.poster-cover[data-tone="2"] {
+  background: linear-gradient(150deg, #655d75, #302d41);
+}
+
+.poster-cover::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  z-index: -1;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    font-optical-sizing: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Dark scrim over cinematic imagery so text stays readable */
+@utility scrim-hero {
+  background: linear-gradient(
+    90deg,
+    oklch(0.2 0.035 258 / 0.92) 0%,
+    oklch(0.2 0.035 258 / 0.7) 45%,
+    oklch(0.2 0.035 258 / 0.15) 100%
+  );
+}
+
+@utility scrim-bottom {
+  background: linear-gradient(0deg, oklch(0.2 0.035 258 / 0.9) 0%, oklch(0.2 0.035 258 / 0) 70%);
+}
+
+@utility scroll-row {
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility film-grain {
+  background-image: radial-gradient(oklch(1 0 0 / 0.05) 1px, transparent 1px);
+  background-size: 3px 3px;
+}

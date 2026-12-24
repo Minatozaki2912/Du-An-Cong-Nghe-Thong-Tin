@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.output/
+.vercel/
+.wrangler/
+data/*.sqlite3*
+data/dacntt/verification/

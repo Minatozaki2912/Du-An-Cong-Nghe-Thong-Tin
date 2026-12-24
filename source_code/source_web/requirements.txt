@@ -1,0 +1,8 @@
+# Spaces mounts this file at /tmp during installation, before copying backend/.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pandas>=2.2,<3
+gradio==6.33.0
+spaces==0.52.1
+torch==2.9.1
+tzdata>=2024.1

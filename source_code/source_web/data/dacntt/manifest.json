@@ -1,0 +1,58 @@
+{
+  "dataset": "KION_10000users_full15963catalog_v1",
+  "default_model": "M4",
+  "models": {
+    "M0": {
+      "label": "Không ngữ cảnh",
+      "context": "time",
+      "baseline": true,
+      "source_archive": "01_M0_M1_Results.zip",
+      "source_checkpoint": "model_WithoutContext_PERc.pt",
+      "source_checkpoint_sha256": "41d3fae86a8fa6d4416a53f70ab39cd623968deb7b3bdf5d8d9f83172ab00e17",
+      "installed_sha256": "48a178c095ca0674af361454326b240f0ae6e9a517e2f3f68c496ecbddb9120b"
+    },
+    "M1": {
+      "label": "Time · CSAW",
+      "context": "time",
+      "baseline": false,
+      "source_archive": "01_M0_M1_Results.zip",
+      "source_checkpoint": "model_Time_CSAW_PERc.pt",
+      "source_checkpoint_sha256": "54c57f537a67bc8e9ab8f9c49ad5ab94bda4b3bfd42b2d3678770ba07709938f",
+      "installed_sha256": "6ee6e4f836b0aeced84911a37028d2d67c50f038b5a2748c1620f5d1a3008480"
+    },
+    "M2": {
+      "label": "Engagement · CSAW",
+      "context": "engagement",
+      "baseline": false,
+      "source_archive": "02_M2_Results.zip",
+      "source_checkpoint": "model_Engagement_CSAW_PERc.pt",
+      "source_checkpoint_sha256": "73a6888086ee2d15ab696a1d2c9b7f2dd8384abe87871e7916348d63b63beb94",
+      "installed_sha256": "4321d35c460db817557644e82b74a53d2f9d8b09f2ebfeb9702e568a60aa5943"
+    },
+    "M3": {
+      "label": "Joint Context · CSAW",
+      "context": "joint",
+      "baseline": false,
+      "source_archive": "03_M3_Results.zip",
+      "source_checkpoint": "model_Joint_CSAW_PERc.pt",
+      "source_checkpoint_sha256": "91ca7ab975f6d9eed1a8481cc4efc646b967c587d86f5f541901d19cd3057342",
+      "installed_sha256": "c9e7a0118247343de2ad026189a849f618b5d55c689887fee1d7e4b2d8c75ec2"
+    },
+    "M4": {
+      "label": "Joint Supervised Catalog",
+      "context": "joint",
+      "baseline": false,
+      "source_archive": "04_M4_Results.zip",
+      "source_checkpoint": "model_joint_supervised_1000.pt",
+      "source_checkpoint_sha256": "e4a998170311a41b61ca7bbae7041486c645ed7e4d1cb65f8a5aabb950f6f596",
+      "installed_sha256": "9d5f0c4480f2acfb8551444a82e99d667d776891b11a1854e76d9593bd003d9e"
+    }
+  },
+  "dataset_archive_sha256": "31acdf97dbe98cc382076b549806c43c09f24d9a473ca92f01e04089dd5b12c4",
+  "fingerprint": "a51fdea53539a591b482fdd74df0f070a4a7de77001a5785cf88e98266ba3b8c",
+  "files": {
+    "interactions.csv": "aae3bef66c9d3aa567d2e0dfc15234771e559bfc4fb1fe58faceaa12c9fafdc4",
+    "items.csv": "d81eb537b407d096da3df6f5e714a53c958bd6d1e8d3fc94afd0aa439911f7cd",
+    "user_split.csv": "2f08c806c1afbfed49e9f5dc8a255c663f69fd89acaeed95b971e14b163483db"
+  }
+}
